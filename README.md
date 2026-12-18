@@ -14,9 +14,25 @@ A team-built trip planner that turns your interests, budget, and pace into an ed
 
 [Live demo](https://wayora-ten.vercel.app/) · [Project write-up](https://github.com/mehmeteminakkaya/wayora/blob/main/docs/deliverables/final-project-wayora.md)
 
-- **[KobiFlow](https://github.com/mehmeteminakkaya/KobiFlow)** — Inventory, B2B orders, and invoice OCR for small businesses. Built with FastAPI, React, and NVIDIA vision OCR. Google Hackathon finalist. [Live app](https://kobiflow-app.vercel.app)
-- **[Mİ-GO](https://github.com/mehmeteminakkaya/Migo)** — Android career guide that uses YÖK Atlas data to suggest education and career paths. Built with Kotlin and Jetpack Compose.
-- **[Food Photo → Recipe Finder](https://github.com/mehmeteminakkaya/swe015-food-recipe-finder)** — Recognizes a dish from a photo, shows what the model focused on with Grad-CAM, and finds recipes matching a request in English or Turkish.
+<a href="assets/projects/wayora.png"><img src="assets/projects/wayora.png" width="760" alt="Wayora trip planner showing the city picker and a preview of Berlin"></a>
+
+### [KobiFlow](https://github.com/mehmeteminakkaya/KobiFlow)
+
+Inventory, B2B orders, and invoice OCR for small businesses. Built with FastAPI, React, and NVIDIA vision OCR. Google Hackathon finalist. [Live app](https://kobiflow-app.vercel.app)
+
+<a href="assets/projects/kobiflow.png"><img src="assets/projects/kobiflow.png" width="760" alt="KobiFlow dashboard with sales trends, order totals, and low-stock alerts"></a>
+
+### [Mİ-GO](https://github.com/mehmeteminakkaya/Migo)
+
+Android career guide that uses YÖK Atlas data to suggest education and career paths. Built with Kotlin and Jetpack Compose.
+
+<a href="assets/projects/migo.png"><img src="assets/projects/migo.png" width="230" alt="Mİ-GO Android welcome screen with options for exploring career paths"></a>
+
+### [Food Photo → Recipe Finder](https://github.com/mehmeteminakkaya/swe015-food-recipe-finder)
+
+Recognizes a dish from a photo, shows what the model focused on with Grad-CAM, and finds recipes matching a request in English or Turkish.
+
+<a href="assets/projects/recipe-finder.png"><img src="assets/projects/recipe-finder.png" width="760" alt="Food Photo to Recipe Finder app showing a pizza prediction, Grad-CAM heat map, and recipe search"></a>
 
 ## Open-source tools
 
