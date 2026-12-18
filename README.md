@@ -1,10 +1,21 @@
-# Mehmet Emin Akkaya
+<p align="center">
+  <img src="assets/profile/banner.png" alt="Mehmet Emin Akkaya" width="100%">
+</p>
 
-**Computer Engineering student at Istinye University, Istanbul**
+<p align="center">
+  <strong>Computer Engineering student at Istinye University, Istanbul</strong><br>
+  I build desktop and browser tools and explore applied AI through web and Android projects.
+</p>
 
-I build desktop and browser tools, and explore applied AI through web and Android projects.
+<p align="center">
+  <a href="https://mehmeteminakkaya.com"><img src="assets/profile/portfolio.png" width="116" alt="Portfolio"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/mehmeteminakkaya/"><img src="assets/profile/linkedin.png" width="116" alt="LinkedIn"></a>
+</p>
 
-[Portfolio](https://mehmeteminakkaya.com) · [LinkedIn](https://www.linkedin.com/in/mehmeteminakkaya/)
+<p align="center">
+  <img src="assets/profile/toolkit.png" width="360" alt="Technologies I use: TypeScript, React, Node.js, Python, FastAPI, Kotlin, C#, and Git">
+</p>
 
 ## Featured projects
 
